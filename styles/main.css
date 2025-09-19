@@ -1,0 +1,29 @@
+/* Najee Kenion - 09/18/2025 */
+
+/* Required field styling */
+.required {
+    border: 2px solid orange;
+}
+
+/* Invalid email styling */
+.invalid-email {
+    border: 2px solid red;
+}
+
+/* Simple nav styling */
+nav ul {
+    list-style-type: none;
+    background-color: lightgray;
+    padding: 10px;
+}
+
+nav ul li {
+    display: inline;
+    margin-right: 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    font-weight: bold;
+    color: blue;
+}
